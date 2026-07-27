@@ -1,0 +1,26 @@
+# Unity generated
+UnityProject/[Ll]ibrary/
+UnityProject/[Tt]emp/
+UnityProject/[Oo]bj/
+UnityProject/[Bb]uild/
+UnityProject/[Bb]uilds/
+UnityProject/[Ll]ogs/
+UnityProject/[Mm]emoryCaptures/
+UnityProject/[Uu]serSettings/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# Blender autosave/backup
+BlenderAssets/*.blend1
+BlenderAssets/*.blend2
+
+# OS
+.DS_Store
+Thumbs.db
